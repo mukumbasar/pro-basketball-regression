@@ -1,6 +1,6 @@
 # Pro-Basketball Regression: Does the Three-Point Revolution Still Reign Supreme?
 
-A linear regression assessment modelling game point differential from team and opponent three-point attempts and shooting percentages, following an exploratory data analysis of the three-point landscape in the 2025–2026 NBA season.
+A linear regression assessment modelling game point differential from three-point attempts and shooting percentages of matchups, following an exploratory data analysis of the three-point landscape in the 2025–2026 NBA season.
 
 **[View the Jupyter Notebook here: (`pro_basketball_regression.ipynb`)](./pro_basketball_regression.ipynb)**
 
