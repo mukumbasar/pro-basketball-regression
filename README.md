@@ -5,7 +5,7 @@ A linear regression assessment modelling game point differential from three-poin
 **[View the Jupyter Notebook here: (`pro_basketball_regression.ipynb`)](./pro_basketball_regression.ipynb)**
 
 ## Datasets & Tech Stack
-* **Data:** Two datasets (`data/2025-26-team-game-results.csv` & `data/2025-26-player-season-totals.csv`) which are sourced from [BoxScore Lab](https://boxscorelab.com/downloads/) (official NBA Stats data that is licensed under CC BY 4.0)
+* **Data:** Two datasets (`2025-26-team-game-results` & `2025-26-player-season-totals`) which are sourced from [BoxScore Lab](https://boxscorelab.com/downloads/) (official NBA Stats data that is licensed under CC BY 4.0)
 * **Tools:** Python; pandas, numpy, scikit-learn, matplotlib, seaborn
 
 ## Feel free to run it yourself and iterate on it:
