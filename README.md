@@ -10,7 +10,7 @@ A linear regression assessment modelling game point differential from three-poin
 
 ## Feel free to run it yourself and iterate on it:
 ```bash
-git clone [https://github.com/mukumbasar/pro-basketball-regression](https://github.com/mukumbasar/pro-basketball-regression)
+git clone https://github.com/mukumbasar/pro-basketball-regression.git
 cd pro-basketball-regression
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
